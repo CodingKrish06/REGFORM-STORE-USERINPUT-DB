@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Success</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin: 2rem; }
+    a { display: inline-block; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Thanks! Your registration was submitted.</h1>
+  <p>You can submit another registration or view all submissions.</p>
+
+  <a href="{% url 'register' %}">Submit another</a>
+  <a href="{% url 'submissions_list' %}">View submissions</a>
+</body>
+</html>
+
